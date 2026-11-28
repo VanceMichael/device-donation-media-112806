@@ -30,6 +30,35 @@
         ]
       ],
       "notes": "PC6 证明的是当前修订列出的独立介质，非整机测试。第二份回报更正覆盖，未列介质需回原待证范围。"
+    },
+    {
+      "method": "GET",
+      "path": "/school/SC1/deliveries/REQ7",
+      "request": null,
+      "responses": [
+        [
+          200,
+          {
+            "request": "REQ7",
+            "machines": [
+              "D11"
+            ],
+            "signed": true
+          }
+        ],
+        [
+          200,
+          {
+            "request": "REQ7",
+            "machines": [
+              "D11"
+            ],
+            "signed": true,
+            "incident": "recheck_pending"
+          }
+        ]
+      ],
+      "notes": "收件是逐整机回报，事件通知先进后验，不替代学校作实际收件确认。"
     }
   ]
 }
