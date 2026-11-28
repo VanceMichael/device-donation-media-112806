@@ -1,0 +1,40 @@
+[
+  {
+    "ref": "T1",
+    "machine": "D11",
+    "currentMedia": [
+      "SS1"
+    ],
+    "test": "ok",
+    "site": "W1"
+  },
+  {
+    "ref": "T2",
+    "machine": "D12",
+    "currentMedia": [
+      "SS2"
+    ],
+    "test": "ok",
+    "site": "W1"
+  },
+  {
+    "ref": "C0",
+    "medium": "S11",
+    "owner": "ORG1",
+    "action": "accepted_return"
+  },
+  {
+    "ref": "SCH6",
+    "machine": "D11",
+    "school": "SC1",
+    "request": "REQ7",
+    "kind": "received"
+  },
+  {
+    "ref": "REQ7",
+    "school": "SC1",
+    "grade": "lab",
+    "minGB": 256,
+    "requested": 2
+  }
+]

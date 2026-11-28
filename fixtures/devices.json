@@ -1,0 +1,48 @@
+{
+  "devices": [
+    {
+      "tag": "D11",
+      "owner": "ORG1",
+      "originalMedia": [
+        "S11",
+        "S12"
+      ],
+      "grade": "lab"
+    },
+    {
+      "tag": "D12",
+      "owner": "ORG1",
+      "originalMedia": [
+        "S21"
+      ],
+      "grade": "lab"
+    },
+    {
+      "tag": "D13",
+      "owner": "ORG2",
+      "originalMedia": [
+        "S31"
+      ],
+      "grade": "office"
+    }
+  ],
+  "replacements": [
+    {
+      "id": "SS1",
+      "capacityGB": 256,
+      "state": "available"
+    },
+    {
+      "id": "SS2",
+      "capacityGB": 512,
+      "state": "available"
+    }
+  ],
+  "mandates": {
+    "S11": "return",
+    "S12": "disposition",
+    "S21": "disposition",
+    "S31": "reusable"
+  },
+  "returnAuthority": "仅原资产方的签收能完成返还。"
+}

@@ -1,0 +1,35 @@
+{
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/certifier/proofs/PC6",
+      "request": null,
+      "responses": [
+        [
+          200,
+          {
+            "id": "PC6",
+            "rev": 1,
+            "media": [
+              "S12",
+              "S21"
+            ],
+            "effect": "done"
+          }
+        ],
+        [
+          200,
+          {
+            "id": "PC6",
+            "rev": 2,
+            "media": [
+              "S21"
+            ],
+            "effect": "done"
+          }
+        ]
+      ],
+      "notes": "PC6 证明的是当前修订列出的独立介质，非整机测试。第二份回报更正覆盖，未列介质需回原待证范围。"
+    }
+  ]
+}
